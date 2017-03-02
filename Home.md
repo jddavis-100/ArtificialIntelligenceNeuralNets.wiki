@@ -1,1 +1,3 @@
-Welcome to the ArtificialIntelligenceNeuralNets wiki!
+Welcome to the Artificial Intelligence and Neural Nets Repository.
+
+I created this repository because of the limited information and repositories I found on-line.  My goal for the portion of my project on team I was working on was to create the 'brains' of a chat-bot that ran on artificial intelligence with only one source of initial input data (which was not in fact user text or speech).  To do so, the only tool I found successful was neural nets.  I became fascinated by neural nets variety, flexibility and mathematical magic.  You'll find in this wiki some code, some philosophy and some information.  Enjoy!
